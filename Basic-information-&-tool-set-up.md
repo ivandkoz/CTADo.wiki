@@ -1,7 +1,7 @@
 **Welcome to the differential-computing-TADs wiki!**
 
 
-
+## About CTADo
 CTADo aimed at providing a accurate, user-friendly approach to differential analysis of boundaries ofinteracting domains between two Hi-C datasets.
 
 Identification four types of boundary changes based on the given TAD boundaries: 
@@ -10,13 +10,14 @@ Identification four types of boundary changes based on the given TAD boundaries:
 * TADs split
 * TADs shift 
 
+## Cloning repository
 To get the tool CTADO.py clone the git repository:
 
 ```
 git clone git@github.com:ivandkoz/differential-computing-TADs.git && cd differential-computing-TADs
 ```
 
-
+## Creating enviroment
 To install the conda environment:
 ```
 conda env create --name stado -f requirments.txt
