@@ -34,7 +34,27 @@ cooler balance data/4DNFIHXCPUAP_rs.mcool::resolutions/100000
 Next step is to create cooler insulation table:
 
 ```
+python -c 'from scr.calculate_intensity_change import get_boundaries; get_boundaries("data/4DNFIL6BHWZL_rs.mcool", 100000, 400000, True)'
+python -c 'from scr.calculate_intensity_change import get_boundaries; get_boundaries("data/4DNFIHXCPUAP_rs.mcool", 100000, 400000, True)'
+```
+
+**Note:**
+
+Files would be saved to `data/` with the name format `<chr>_<window>_boundaries.csv`
+
+
+Perform CTADO:
 
 ```
+python CTADO.py data/4DNFIL6BHWZL_rs.mcool data/4DNFIHXCPUAP_rs.mcool 100000 400000 200000 100000 data/4DNFIL6BHWZL_rs.mcool_400000_boundaries.csv data/4DNFIHXCPUAP_rs.mcool_400000_boundaries.csv --save True
+```
+
+The final result contain:
+* intensity_change_result.csv
+* table merge
+* table split
+* `graphics` with graphics in it
+
+
 
 
